@@ -896,26 +896,42 @@ nav a.active {
     transform: translateY(-5px);
 }
 
-/* CV BUTTON */
-
-.cv-btn {
-    display: inline-block;
-    padding: 14px 30px;
-
-    background: #2563eb;
-    color: white;
-
-    border-radius: 30px;
-
-    text-decoration: none;
-    font-weight: 600;
-
-    transition: 0.3s;
+/* CV Buttons container */
+.cv-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    align-items: center;
 }
 
-.cv-btn:hover {
-    background: #1e40af;
-    transform: scale(1.05);
+/* Download + View buttons */
+.download-cv,
+.view-cv {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, #4f8cff, #6bd5ff);
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    z-index: 10;
+    position: relative;
+}
+
+/* Hover effect */
+.download-cv:hover,
+.view-cv:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Fix click blocking */
+.download-cv,
+.view-cv {
+    pointer-events: auto;
 }
 
 /* Cute Stickers */
